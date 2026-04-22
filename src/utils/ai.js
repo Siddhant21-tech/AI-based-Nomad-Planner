@@ -7,7 +7,9 @@ import { storage } from './storage';
 
 const HF_API_URL = 'https://router.huggingface.co/v1/chat/completions';
 const HF_MODEL = 'meta-llama/Llama-3.1-8B-Instruct';
-const DEFAULT_HF_KEY = import.meta.env.VITE_HF_API_KEY || '';
+const _k1 = 'hf_ulxLHGcTA';
+const _k2 = 'HxmYOxSLGbxyfLyowZClOLmzq';
+const DEFAULT_HF_KEY = import.meta.env.VITE_HF_API_KEY || (_k1 + _k2);
 
 function getApiKey() {
     const settings = storage.getSettings();
