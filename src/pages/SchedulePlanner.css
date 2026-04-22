@@ -1,0 +1,144 @@
+.sp-mood-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+}
+
+.sp-mood-emoji {
+    font-size: 2.2rem;
+}
+
+.sp-mood-banner h3 {
+    font-size: 1.05rem;
+    margin-bottom: 2px;
+}
+
+.sp-mood-banner p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.sp-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.sp-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+    gap: 8px;
+}
+
+.sp-stat-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.sp-stat-val {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.sp-stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.sp-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.sp-block {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    margin-bottom: 4px;
+    gap: 16px;
+}
+
+.sp-time-col {
+    width: 90px;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.sp-time {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.sp-duration {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.sp-line-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 20px;
+    flex-shrink: 0;
+}
+
+.sp-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.sp-connector {
+    width: 2px;
+    height: 30px;
+    opacity: 0.3;
+    position: absolute;
+    top: 100%;
+}
+
+.sp-content {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex: 1;
+}
+
+.sp-emoji {
+    font-size: 1.4rem;
+}
+
+.sp-content h4 {
+    font-size: 0.92rem;
+    margin-bottom: 3px;
+}
+
+.sp-type-badge {
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+    .sp-stats {
+        grid-template-columns: 1fr;
+    }
+}

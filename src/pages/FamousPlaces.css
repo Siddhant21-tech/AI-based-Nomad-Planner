@@ -1,0 +1,154 @@
+.fp-search {
+    padding: 20px 24px;
+    margin-bottom: 24px;
+}
+
+.fp-search-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.fp-search-row .input-field {
+    flex: 1;
+}
+
+.fp-quick-cities {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.fp-ai-response {
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 3px solid var(--accent-cyan);
+}
+
+.fp-ai-response h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--accent-cyan);
+}
+
+.fp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.fp-card {
+    padding: 22px;
+}
+
+.fp-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.fp-icon {
+    font-size: 2rem;
+}
+
+.fp-type {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.fp-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.fp-desc {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.fp-map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 10px;
+    font-size: 0.75rem;
+    color: var(--accent-cyan);
+    text-decoration: none;
+    transition: opacity var(--transition-normal);
+}
+
+.fp-map-link:hover {
+    opacity: 0.8;
+}
+
+.fp-map-section {
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.fp-map-section h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+}
+
+.fp-empty {
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.fp-empty-icon {
+    font-size: 4rem;
+    margin-bottom: 16px;
+}
+
+.fp-empty h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.fp-empty p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+    display: inline-block;
+}
+
+@media (max-width: 1024px) {
+    .fp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .fp-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fp-search-row {
+        flex-direction: column;
+    }
+}

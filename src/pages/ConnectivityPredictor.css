@@ -1,0 +1,85 @@
+.cn-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cn-card {
+    padding: 24px;
+}
+
+.cn-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.cn-wifi-icon {
+    font-size: 2rem;
+}
+
+.cn-grade {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cn-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 16px;
+}
+
+.cn-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cn-metric {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cn-metric-label {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cn-metric-value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.cn-bar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cn-bar-wrap .score-bar {
+    flex: 1;
+}
+
+.cn-bar-val {
+    font-size: 0.85rem;
+    font-weight: 600;
+    min-width: 40px;
+}
+
+@media (max-width: 1024px) {
+    .cn-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .cn-grid {
+        grid-template-columns: 1fr;
+    }
+}

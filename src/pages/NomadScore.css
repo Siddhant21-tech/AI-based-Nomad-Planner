@@ -1,0 +1,134 @@
+.ns-leaderboard {
+    padding: 24px;
+    margin-bottom: 28px;
+}
+
+.ns-leaderboard h3 {
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+}
+
+.ns-lb-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ns-lb-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 16px;
+    background: var(--bg-glass);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+}
+
+.ns-lb-item:hover {
+    background: var(--bg-glass-hover);
+}
+
+.ns-rank {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--bg-glass);
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.ns-rank.top-1 {
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: #fff;
+}
+
+.ns-rank.top-2 {
+    background: linear-gradient(135deg, #94a3b8, #64748b);
+    color: #fff;
+}
+
+.ns-rank.top-3 {
+    background: linear-gradient(135deg, #d97706, #b45309);
+    color: #fff;
+}
+
+.ns-lb-img {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.ns-lb-info {
+    flex: 1;
+}
+
+.ns-lb-info h4 {
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.ns-lb-tags {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.ns-lb-score {
+    text-align: right;
+}
+
+.ns-lb-score-val {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--accent-cyan);
+}
+
+.ns-lb-score-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.ns-charts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.ns-chart-card {
+    padding: 20px;
+    text-align: center;
+}
+
+.ns-chart-card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.ns-metrics-row {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    margin-top: 6px;
+}
+
+@media (max-width: 1024px) {
+    .ns-charts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .ns-charts {
+        grid-template-columns: 1fr;
+    }
+}

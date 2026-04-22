@@ -1,0 +1,10 @@
+.map-embed {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-glass);
+    margin-top: 12px;
+}
+
+.map-embed iframe {
+    display: block;
+}
